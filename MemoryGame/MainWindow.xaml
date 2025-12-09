@@ -1,0 +1,21 @@
+﻿<Window x:Class="MemoryGame.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MemoryGame"
+        mc:Ignorable="d"
+        Title="Gra w Pamięć - Wykonał: Maciej Biegun gr.2" Height="500" Width="500" Background="SeaShell">
+    <Grid>
+        
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+        </Grid.RowDefinitions>
+        
+        <TextBlock Name="StatusText" FontSize="20" TextAlignment="Center" Margin="5" Grid.Row="0">Liczba prób: 0</TextBlock>
+        <UniformGrid Name="Board" Rows="4" Columns="4" Grid.Row="1" Margin="10"></UniformGrid>
+        <Button Name="Restart" Grid.Row="2" Click="RestartGame" Visibility="Collapsed" Margin="5" Padding="5" FontSize="15">Zagraj Ponownie</Button>
+    </Grid>
+</Window>
